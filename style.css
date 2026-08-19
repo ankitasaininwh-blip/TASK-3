@@ -1,0 +1,25 @@
+body{
+    background-color:rgb(219, 78, 205);
+}
+.head{
+    color:darkblue;
+}
+#bglime{
+    background-color: rgb(151, 113, 186);
+}
+.head#bglime{
+    color:red;
+}
+p{
+    color:white;
+}
+#para{
+    color:green;
+}
+#para{
+    color:black;
+    font-size: larger;
+}
+li span{
+    color: rgb(19, 230, 50);
+}
